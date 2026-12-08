@@ -2,7 +2,7 @@
 
 An independent aviation-inspired business intelligence portfolio project developed as a practical application of SDAIA Academy's. It explores ticket pricing, purchases, tourism, satisfaction and complaints across five Saudi destinations.
 
-**Planned live demo:** [GitHub Pages](https://aseel-aihub.github.io/RiyadhAir-Analytics/) — deployment has not yet been verified. The included `dashboard.html` works as a standalone offline dashboard.
+**Planned live demo:** [GitHub Pages](https://aseel-aihub.github.io/RiyadhAir-Analytics/) 
 
 > Educational scenario only. All data are illustrative; this project is not affiliated with, endorsed by, or an official product of Riyadh Air or SDAIA Academy. Destinations are not a verified route list.
 
