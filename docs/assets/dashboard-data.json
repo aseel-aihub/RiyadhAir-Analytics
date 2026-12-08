@@ -1,0 +1,2192 @@
+{
+  "ticket_sales": [
+    {
+      "date": "2025-01-06",
+      "city": "Riyadh",
+      "ticket_purchases": 620,
+      "ticket_price_sar": 280
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Riyadh",
+      "ticket_purchases": 680,
+      "ticket_price_sar": 260
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Riyadh",
+      "ticket_purchases": 710,
+      "ticket_price_sar": 310
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Riyadh",
+      "ticket_purchases": 650,
+      "ticket_price_sar": 290
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Riyadh",
+      "ticket_purchases": 740,
+      "ticket_price_sar": 270
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Riyadh",
+      "ticket_purchases": 780,
+      "ticket_price_sar": 320
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Riyadh",
+      "ticket_purchases": 720,
+      "ticket_price_sar": 300
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Riyadh",
+      "ticket_purchases": 810,
+      "ticket_price_sar": 285
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Riyadh",
+      "ticket_purchases": 850,
+      "ticket_price_sar": 330
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Riyadh",
+      "ticket_purchases": 790,
+      "ticket_price_sar": 310
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Riyadh",
+      "ticket_purchases": 880,
+      "ticket_price_sar": 295
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Riyadh",
+      "ticket_purchases": 910,
+      "ticket_price_sar": 340
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Jeddah",
+      "ticket_purchases": 750,
+      "ticket_price_sar": 320
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Jeddah",
+      "ticket_purchases": 810,
+      "ticket_price_sar": 350
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Jeddah",
+      "ticket_purchases": 790,
+      "ticket_price_sar": 310
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Jeddah",
+      "ticket_purchases": 850,
+      "ticket_price_sar": 340
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Jeddah",
+      "ticket_purchases": 890,
+      "ticket_price_sar": 360
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Jeddah",
+      "ticket_purchases": 920,
+      "ticket_price_sar": 330
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Jeddah",
+      "ticket_purchases": 880,
+      "ticket_price_sar": 370
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Jeddah",
+      "ticket_purchases": 950,
+      "ticket_price_sar": 345
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Jeddah",
+      "ticket_purchases": 980,
+      "ticket_price_sar": 390
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Jeddah",
+      "ticket_purchases": 1020,
+      "ticket_price_sar": 360
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Jeddah",
+      "ticket_purchases": 990,
+      "ticket_price_sar": 380
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Jeddah",
+      "ticket_purchases": 1080,
+      "ticket_price_sar": 410
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Dammam",
+      "ticket_purchases": 340,
+      "ticket_price_sar": 220
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Dammam",
+      "ticket_purchases": 380,
+      "ticket_price_sar": 240
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Dammam",
+      "ticket_purchases": 410,
+      "ticket_price_sar": 210
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Dammam",
+      "ticket_purchases": 390,
+      "ticket_price_sar": 250
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Dammam",
+      "ticket_purchases": 420,
+      "ticket_price_sar": 230
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Dammam",
+      "ticket_purchases": 460,
+      "ticket_price_sar": 260
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Dammam",
+      "ticket_purchases": 440,
+      "ticket_price_sar": 245
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Dammam",
+      "ticket_purchases": 480,
+      "ticket_price_sar": 225
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Dammam",
+      "ticket_purchases": 510,
+      "ticket_price_sar": 270
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Dammam",
+      "ticket_purchases": 490,
+      "ticket_price_sar": 255
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Dammam",
+      "ticket_purchases": 520,
+      "ticket_price_sar": 280
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Dammam",
+      "ticket_purchases": 550,
+      "ticket_price_sar": 265
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Abha",
+      "ticket_purchases": 260,
+      "ticket_price_sar": 270
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Abha",
+      "ticket_purchases": 290,
+      "ticket_price_sar": 290
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Abha",
+      "ticket_purchases": 310,
+      "ticket_price_sar": 260
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Abha",
+      "ticket_purchases": 280,
+      "ticket_price_sar": 310
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Abha",
+      "ticket_purchases": 340,
+      "ticket_price_sar": 280
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Abha",
+      "ticket_purchases": 370,
+      "ticket_price_sar": 320
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Abha",
+      "ticket_purchases": 350,
+      "ticket_price_sar": 300
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Abha",
+      "ticket_purchases": 390,
+      "ticket_price_sar": 340
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Abha",
+      "ticket_purchases": 420,
+      "ticket_price_sar": 315
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Abha",
+      "ticket_purchases": 460,
+      "ticket_price_sar": 350
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Abha",
+      "ticket_purchases": 440,
+      "ticket_price_sar": 330
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Abha",
+      "ticket_purchases": 480,
+      "ticket_price_sar": 370
+    },
+    {
+      "date": "2025-01-06",
+      "city": "AlUla",
+      "ticket_purchases": 150,
+      "ticket_price_sar": 450
+    },
+    {
+      "date": "2025-01-13",
+      "city": "AlUla",
+      "ticket_purchases": 180,
+      "ticket_price_sar": 420
+    },
+    {
+      "date": "2025-01-20",
+      "city": "AlUla",
+      "ticket_purchases": 210,
+      "ticket_price_sar": 480
+    },
+    {
+      "date": "2025-01-27",
+      "city": "AlUla",
+      "ticket_purchases": 190,
+      "ticket_price_sar": 460
+    },
+    {
+      "date": "2025-02-03",
+      "city": "AlUla",
+      "ticket_purchases": 230,
+      "ticket_price_sar": 500
+    },
+    {
+      "date": "2025-02-10",
+      "city": "AlUla",
+      "ticket_purchases": 250,
+      "ticket_price_sar": 470
+    },
+    {
+      "date": "2025-02-17",
+      "city": "AlUla",
+      "ticket_purchases": 240,
+      "ticket_price_sar": 520
+    },
+    {
+      "date": "2025-02-24",
+      "city": "AlUla",
+      "ticket_purchases": 280,
+      "ticket_price_sar": 490
+    },
+    {
+      "date": "2025-03-03",
+      "city": "AlUla",
+      "ticket_purchases": 300,
+      "ticket_price_sar": 550
+    },
+    {
+      "date": "2025-03-10",
+      "city": "AlUla",
+      "ticket_purchases": 290,
+      "ticket_price_sar": 530
+    },
+    {
+      "date": "2025-03-17",
+      "city": "AlUla",
+      "ticket_purchases": 320,
+      "ticket_price_sar": 510
+    },
+    {
+      "date": "2025-03-24",
+      "city": "AlUla",
+      "ticket_purchases": 340,
+      "ticket_price_sar": 580
+    }
+  ],
+  "tourism_satisfaction": [
+    {
+      "date": "2025-01-06",
+      "city": "Riyadh",
+      "visitors": 850,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Riyadh",
+      "visitors": 920,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Riyadh",
+      "visitors": 980,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Riyadh",
+      "visitors": 900,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Riyadh",
+      "visitors": 1010,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Riyadh",
+      "visitors": 1080,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Riyadh",
+      "visitors": 990,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Riyadh",
+      "visitors": 1120,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Riyadh",
+      "visitors": 1180,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Riyadh",
+      "visitors": 1100,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Riyadh",
+      "visitors": 1210,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Riyadh",
+      "visitors": 1260,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Jeddah",
+      "visitors": 1050,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Jeddah",
+      "visitors": 1120,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Jeddah",
+      "visitors": 1090,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Jeddah",
+      "visitors": 1180,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Jeddah",
+      "visitors": 1240,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Jeddah",
+      "visitors": 1280,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Jeddah",
+      "visitors": 1210,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Jeddah",
+      "visitors": 1350,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Jeddah",
+      "visitors": 1390,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Jeddah",
+      "visitors": 1450,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Jeddah",
+      "visitors": 1400,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Jeddah",
+      "visitors": 1520,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Dammam",
+      "visitors": 480,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Dammam",
+      "visitors": 520,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Dammam",
+      "visitors": 560,
+      "satisfaction": 4.0
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Dammam",
+      "visitors": 540,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Dammam",
+      "visitors": 590,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Dammam",
+      "visitors": 630,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Dammam",
+      "visitors": 610,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Dammam",
+      "visitors": 670,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Dammam",
+      "visitors": 710,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Dammam",
+      "visitors": 690,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Dammam",
+      "visitors": 740,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Dammam",
+      "visitors": 780,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Abha",
+      "visitors": 390,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Abha",
+      "visitors": 420,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Abha",
+      "visitors": 450,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Abha",
+      "visitors": 410,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Abha",
+      "visitors": 490,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Abha",
+      "visitors": 530,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Abha",
+      "visitors": 510,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Abha",
+      "visitors": 570,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Abha",
+      "visitors": 610,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Abha",
+      "visitors": 650,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Abha",
+      "visitors": 630,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Abha",
+      "visitors": 690,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-01-06",
+      "city": "AlUla",
+      "visitors": 220,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-01-13",
+      "city": "AlUla",
+      "visitors": 260,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-01-20",
+      "city": "AlUla",
+      "visitors": 300,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-27",
+      "city": "AlUla",
+      "visitors": 280,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-02-03",
+      "city": "AlUla",
+      "visitors": 340,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-10",
+      "city": "AlUla",
+      "visitors": 370,
+      "satisfaction": 4.7
+    },
+    {
+      "date": "2025-02-17",
+      "city": "AlUla",
+      "visitors": 350,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-24",
+      "city": "AlUla",
+      "visitors": 410,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-03-03",
+      "city": "AlUla",
+      "visitors": 450,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-03-10",
+      "city": "AlUla",
+      "visitors": 430,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-17",
+      "city": "AlUla",
+      "visitors": 480,
+      "satisfaction": 4.7
+    },
+    {
+      "date": "2025-03-24",
+      "city": "AlUla",
+      "visitors": 510,
+      "satisfaction": 4.4
+    }
+  ],
+  "joined_dataset": [
+    {
+      "date": "2025-01-06",
+      "city": "Riyadh",
+      "ticket_purchases": 620,
+      "ticket_price_sar": 280,
+      "visitors": 850,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Riyadh",
+      "ticket_purchases": 680,
+      "ticket_price_sar": 260,
+      "visitors": 920,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Riyadh",
+      "ticket_purchases": 710,
+      "ticket_price_sar": 310,
+      "visitors": 980,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Riyadh",
+      "ticket_purchases": 650,
+      "ticket_price_sar": 290,
+      "visitors": 900,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Riyadh",
+      "ticket_purchases": 740,
+      "ticket_price_sar": 270,
+      "visitors": 1010,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Riyadh",
+      "ticket_purchases": 780,
+      "ticket_price_sar": 320,
+      "visitors": 1080,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Riyadh",
+      "ticket_purchases": 720,
+      "ticket_price_sar": 300,
+      "visitors": 990,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Riyadh",
+      "ticket_purchases": 810,
+      "ticket_price_sar": 285,
+      "visitors": 1120,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Riyadh",
+      "ticket_purchases": 850,
+      "ticket_price_sar": 330,
+      "visitors": 1180,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Riyadh",
+      "ticket_purchases": 790,
+      "ticket_price_sar": 310,
+      "visitors": 1100,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Riyadh",
+      "ticket_purchases": 880,
+      "ticket_price_sar": 295,
+      "visitors": 1210,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Riyadh",
+      "ticket_purchases": 910,
+      "ticket_price_sar": 340,
+      "visitors": 1260,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Jeddah",
+      "ticket_purchases": 750,
+      "ticket_price_sar": 320,
+      "visitors": 1050,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Jeddah",
+      "ticket_purchases": 810,
+      "ticket_price_sar": 350,
+      "visitors": 1120,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Jeddah",
+      "ticket_purchases": 790,
+      "ticket_price_sar": 310,
+      "visitors": 1090,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Jeddah",
+      "ticket_purchases": 850,
+      "ticket_price_sar": 340,
+      "visitors": 1180,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Jeddah",
+      "ticket_purchases": 890,
+      "ticket_price_sar": 360,
+      "visitors": 1240,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Jeddah",
+      "ticket_purchases": 920,
+      "ticket_price_sar": 330,
+      "visitors": 1280,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Jeddah",
+      "ticket_purchases": 880,
+      "ticket_price_sar": 370,
+      "visitors": 1210,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Jeddah",
+      "ticket_purchases": 950,
+      "ticket_price_sar": 345,
+      "visitors": 1350,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Jeddah",
+      "ticket_purchases": 980,
+      "ticket_price_sar": 390,
+      "visitors": 1390,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Jeddah",
+      "ticket_purchases": 1020,
+      "ticket_price_sar": 360,
+      "visitors": 1450,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Jeddah",
+      "ticket_purchases": 990,
+      "ticket_price_sar": 380,
+      "visitors": 1400,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Jeddah",
+      "ticket_purchases": 1080,
+      "ticket_price_sar": 410,
+      "visitors": 1520,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Dammam",
+      "ticket_purchases": 340,
+      "ticket_price_sar": 220,
+      "visitors": 480,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Dammam",
+      "ticket_purchases": 380,
+      "ticket_price_sar": 240,
+      "visitors": 520,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Dammam",
+      "ticket_purchases": 410,
+      "ticket_price_sar": 210,
+      "visitors": 560,
+      "satisfaction": 4.0
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Dammam",
+      "ticket_purchases": 390,
+      "ticket_price_sar": 250,
+      "visitors": 540,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Dammam",
+      "ticket_purchases": 420,
+      "ticket_price_sar": 230,
+      "visitors": 590,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Dammam",
+      "ticket_purchases": 460,
+      "ticket_price_sar": 260,
+      "visitors": 630,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Dammam",
+      "ticket_purchases": 440,
+      "ticket_price_sar": 245,
+      "visitors": 610,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Dammam",
+      "ticket_purchases": 480,
+      "ticket_price_sar": 225,
+      "visitors": 670,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Dammam",
+      "ticket_purchases": 510,
+      "ticket_price_sar": 270,
+      "visitors": 710,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Dammam",
+      "ticket_purchases": 490,
+      "ticket_price_sar": 255,
+      "visitors": 690,
+      "satisfaction": 4.1
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Dammam",
+      "ticket_purchases": 520,
+      "ticket_price_sar": 280,
+      "visitors": 740,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Dammam",
+      "ticket_purchases": 550,
+      "ticket_price_sar": 265,
+      "visitors": 780,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-06",
+      "city": "Abha",
+      "ticket_purchases": 260,
+      "ticket_price_sar": 270,
+      "visitors": 390,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-13",
+      "city": "Abha",
+      "ticket_purchases": 290,
+      "ticket_price_sar": 290,
+      "visitors": 420,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-01-20",
+      "city": "Abha",
+      "ticket_purchases": 310,
+      "ticket_price_sar": 260,
+      "visitors": 450,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-01-27",
+      "city": "Abha",
+      "ticket_purchases": 280,
+      "ticket_price_sar": 310,
+      "visitors": 410,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-02-03",
+      "city": "Abha",
+      "ticket_purchases": 340,
+      "ticket_price_sar": 280,
+      "visitors": 490,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-10",
+      "city": "Abha",
+      "ticket_purchases": 370,
+      "ticket_price_sar": 320,
+      "visitors": 530,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-02-17",
+      "city": "Abha",
+      "ticket_purchases": 350,
+      "ticket_price_sar": 300,
+      "visitors": 510,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-24",
+      "city": "Abha",
+      "ticket_purchases": 390,
+      "ticket_price_sar": 340,
+      "visitors": 570,
+      "satisfaction": 4.2
+    },
+    {
+      "date": "2025-03-03",
+      "city": "Abha",
+      "ticket_purchases": 420,
+      "ticket_price_sar": 315,
+      "visitors": 610,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-10",
+      "city": "Abha",
+      "ticket_purchases": 460,
+      "ticket_price_sar": 350,
+      "visitors": 650,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-03-17",
+      "city": "Abha",
+      "ticket_purchases": 440,
+      "ticket_price_sar": 330,
+      "visitors": 630,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-03-24",
+      "city": "Abha",
+      "ticket_purchases": 480,
+      "ticket_price_sar": 370,
+      "visitors": 690,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-01-06",
+      "city": "AlUla",
+      "ticket_purchases": 150,
+      "ticket_price_sar": 450,
+      "visitors": 220,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-01-13",
+      "city": "AlUla",
+      "ticket_purchases": 180,
+      "ticket_price_sar": 420,
+      "visitors": 260,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-01-20",
+      "city": "AlUla",
+      "ticket_purchases": 210,
+      "ticket_price_sar": 480,
+      "visitors": 300,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-01-27",
+      "city": "AlUla",
+      "ticket_purchases": 190,
+      "ticket_price_sar": 460,
+      "visitors": 280,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-02-03",
+      "city": "AlUla",
+      "ticket_purchases": 230,
+      "ticket_price_sar": 500,
+      "visitors": 340,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-02-10",
+      "city": "AlUla",
+      "ticket_purchases": 250,
+      "ticket_price_sar": 470,
+      "visitors": 370,
+      "satisfaction": 4.7
+    },
+    {
+      "date": "2025-02-17",
+      "city": "AlUla",
+      "ticket_purchases": 240,
+      "ticket_price_sar": 520,
+      "visitors": 350,
+      "satisfaction": 4.3
+    },
+    {
+      "date": "2025-02-24",
+      "city": "AlUla",
+      "ticket_purchases": 280,
+      "ticket_price_sar": 490,
+      "visitors": 410,
+      "satisfaction": 4.6
+    },
+    {
+      "date": "2025-03-03",
+      "city": "AlUla",
+      "ticket_purchases": 300,
+      "ticket_price_sar": 550,
+      "visitors": 450,
+      "satisfaction": 4.4
+    },
+    {
+      "date": "2025-03-10",
+      "city": "AlUla",
+      "ticket_purchases": 290,
+      "ticket_price_sar": 530,
+      "visitors": 430,
+      "satisfaction": 4.5
+    },
+    {
+      "date": "2025-03-17",
+      "city": "AlUla",
+      "ticket_purchases": 320,
+      "ticket_price_sar": 510,
+      "visitors": 480,
+      "satisfaction": 4.7
+    },
+    {
+      "date": "2025-03-24",
+      "city": "AlUla",
+      "ticket_purchases": 340,
+      "ticket_price_sar": 580,
+      "visitors": 510,
+      "satisfaction": 4.4
+    }
+  ],
+  "tourist_complaints": [
+    {
+      "city": "Riyadh",
+      "complaints": 85,
+      "visitors": 12600,
+      "rate": 6.746031746
+    },
+    {
+      "city": "Jeddah",
+      "complaints": 132,
+      "visitors": 15280,
+      "rate": 8.6387434555
+    },
+    {
+      "city": "Dammam",
+      "complaints": 48,
+      "visitors": 7520,
+      "rate": 6.3829787234
+    },
+    {
+      "city": "Abha",
+      "complaints": 92,
+      "visitors": 6350,
+      "rate": 14.4881889764
+    },
+    {
+      "city": "AlUla",
+      "complaints": 76,
+      "visitors": 4400,
+      "rate": 17.2727272727
+    }
+  ],
+  "published_complaint_types": [
+    {
+      "complaint_type": "High Ticket Price",
+      "complaints": 28.0,
+      "visitors": 4400,
+      "rate": 6.3636363636,
+      "status": "Published"
+    },
+    {
+      "complaint_type": "Booking Problems",
+      "complaints": 19.0,
+      "visitors": 4400,
+      "rate": 4.3181818182,
+      "status": "Published"
+    },
+    {
+      "complaint_type": "Flight Changes",
+      "complaints": 14.0,
+      "visitors": 4400,
+      "rate": 3.1818181818,
+      "status": "Published"
+    },
+    {
+      "complaint_type": "Refund Delays",
+      "complaints": null,
+      "visitors": 4400,
+      "rate": null,
+      "status": "Withheld"
+    },
+    {
+      "complaint_type": "Customer Service",
+      "complaints": null,
+      "visitors": 4400,
+      "rate": null,
+      "status": "Withheld"
+    }
+  ],
+  "monthly_destination_arrivals": [
+    {
+      "city": "Riyadh",
+      "month": "Jan",
+      "month_number": 1,
+      "visitors": 4800
+    },
+    {
+      "city": "Riyadh",
+      "month": "Feb",
+      "month_number": 2,
+      "visitors": 5200
+    },
+    {
+      "city": "Riyadh",
+      "month": "Mar",
+      "month_number": 3,
+      "visitors": 5400
+    },
+    {
+      "city": "Riyadh",
+      "month": "Apr",
+      "month_number": 4,
+      "visitors": 5000
+    },
+    {
+      "city": "Riyadh",
+      "month": "May",
+      "month_number": 5,
+      "visitors": 4700
+    },
+    {
+      "city": "Riyadh",
+      "month": "Jun",
+      "month_number": 6,
+      "visitors": 4200
+    },
+    {
+      "city": "Riyadh",
+      "month": "Jul",
+      "month_number": 7,
+      "visitors": 4000
+    },
+    {
+      "city": "Riyadh",
+      "month": "Aug",
+      "month_number": 8,
+      "visitors": 4300
+    },
+    {
+      "city": "Riyadh",
+      "month": "Sep",
+      "month_number": 9,
+      "visitors": 5100
+    },
+    {
+      "city": "Riyadh",
+      "month": "Oct",
+      "month_number": 10,
+      "visitors": 6500
+    },
+    {
+      "city": "Riyadh",
+      "month": "Nov",
+      "month_number": 11,
+      "visitors": 7600
+    },
+    {
+      "city": "Riyadh",
+      "month": "Dec",
+      "month_number": 12,
+      "visitors": 8200
+    },
+    {
+      "city": "Jeddah",
+      "month": "Jan",
+      "month_number": 1,
+      "visitors": 5600
+    },
+    {
+      "city": "Jeddah",
+      "month": "Feb",
+      "month_number": 2,
+      "visitors": 5800
+    },
+    {
+      "city": "Jeddah",
+      "month": "Mar",
+      "month_number": 3,
+      "visitors": 6200
+    },
+    {
+      "city": "Jeddah",
+      "month": "Apr",
+      "month_number": 4,
+      "visitors": 6800
+    },
+    {
+      "city": "Jeddah",
+      "month": "May",
+      "month_number": 5,
+      "visitors": 7100
+    },
+    {
+      "city": "Jeddah",
+      "month": "Jun",
+      "month_number": 6,
+      "visitors": 7800
+    },
+    {
+      "city": "Jeddah",
+      "month": "Jul",
+      "month_number": 7,
+      "visitors": 8500
+    },
+    {
+      "city": "Jeddah",
+      "month": "Aug",
+      "month_number": 8,
+      "visitors": 8100
+    },
+    {
+      "city": "Jeddah",
+      "month": "Sep",
+      "month_number": 9,
+      "visitors": 6900
+    },
+    {
+      "city": "Jeddah",
+      "month": "Oct",
+      "month_number": 10,
+      "visitors": 6500
+    },
+    {
+      "city": "Jeddah",
+      "month": "Nov",
+      "month_number": 11,
+      "visitors": 6100
+    },
+    {
+      "city": "Jeddah",
+      "month": "Dec",
+      "month_number": 12,
+      "visitors": 6400
+    },
+    {
+      "city": "Dammam",
+      "month": "Jan",
+      "month_number": 1,
+      "visitors": 2800
+    },
+    {
+      "city": "Dammam",
+      "month": "Feb",
+      "month_number": 2,
+      "visitors": 2900
+    },
+    {
+      "city": "Dammam",
+      "month": "Mar",
+      "month_number": 3,
+      "visitors": 3100
+    },
+    {
+      "city": "Dammam",
+      "month": "Apr",
+      "month_number": 4,
+      "visitors": 3300
+    },
+    {
+      "city": "Dammam",
+      "month": "May",
+      "month_number": 5,
+      "visitors": 3500
+    },
+    {
+      "city": "Dammam",
+      "month": "Jun",
+      "month_number": 6,
+      "visitors": 3700
+    },
+    {
+      "city": "Dammam",
+      "month": "Jul",
+      "month_number": 7,
+      "visitors": 3900
+    },
+    {
+      "city": "Dammam",
+      "month": "Aug",
+      "month_number": 8,
+      "visitors": 3800
+    },
+    {
+      "city": "Dammam",
+      "month": "Sep",
+      "month_number": 9,
+      "visitors": 3400
+    },
+    {
+      "city": "Dammam",
+      "month": "Oct",
+      "month_number": 10,
+      "visitors": 3200
+    },
+    {
+      "city": "Dammam",
+      "month": "Nov",
+      "month_number": 11,
+      "visitors": 3000
+    },
+    {
+      "city": "Dammam",
+      "month": "Dec",
+      "month_number": 12,
+      "visitors": 3100
+    },
+    {
+      "city": "Abha",
+      "month": "Jan",
+      "month_number": 1,
+      "visitors": 1200
+    },
+    {
+      "city": "Abha",
+      "month": "Feb",
+      "month_number": 2,
+      "visitors": 1300
+    },
+    {
+      "city": "Abha",
+      "month": "Mar",
+      "month_number": 3,
+      "visitors": 1600
+    },
+    {
+      "city": "Abha",
+      "month": "Apr",
+      "month_number": 4,
+      "visitors": 1900
+    },
+    {
+      "city": "Abha",
+      "month": "May",
+      "month_number": 5,
+      "visitors": 2400
+    },
+    {
+      "city": "Abha",
+      "month": "Jun",
+      "month_number": 6,
+      "visitors": 3200
+    },
+    {
+      "city": "Abha",
+      "month": "Jul",
+      "month_number": 7,
+      "visitors": 4300
+    },
+    {
+      "city": "Abha",
+      "month": "Aug",
+      "month_number": 8,
+      "visitors": 4100
+    },
+    {
+      "city": "Abha",
+      "month": "Sep",
+      "month_number": 9,
+      "visitors": 2900
+    },
+    {
+      "city": "Abha",
+      "month": "Oct",
+      "month_number": 10,
+      "visitors": 2100
+    },
+    {
+      "city": "Abha",
+      "month": "Nov",
+      "month_number": 11,
+      "visitors": 1700
+    },
+    {
+      "city": "Abha",
+      "month": "Dec",
+      "month_number": 12,
+      "visitors": 1400
+    },
+    {
+      "city": "AlUla",
+      "month": "Jan",
+      "month_number": 1,
+      "visitors": 2100
+    },
+    {
+      "city": "AlUla",
+      "month": "Feb",
+      "month_number": 2,
+      "visitors": 2400
+    },
+    {
+      "city": "AlUla",
+      "month": "Mar",
+      "month_number": 3,
+      "visitors": 2200
+    },
+    {
+      "city": "AlUla",
+      "month": "Apr",
+      "month_number": 4,
+      "visitors": 1800
+    },
+    {
+      "city": "AlUla",
+      "month": "May",
+      "month_number": 5,
+      "visitors": 1400
+    },
+    {
+      "city": "AlUla",
+      "month": "Jun",
+      "month_number": 6,
+      "visitors": 1000
+    },
+    {
+      "city": "AlUla",
+      "month": "Jul",
+      "month_number": 7,
+      "visitors": 900
+    },
+    {
+      "city": "AlUla",
+      "month": "Aug",
+      "month_number": 8,
+      "visitors": 1100
+    },
+    {
+      "city": "AlUla",
+      "month": "Sep",
+      "month_number": 9,
+      "visitors": 1600
+    },
+    {
+      "city": "AlUla",
+      "month": "Oct",
+      "month_number": 10,
+      "visitors": 2600
+    },
+    {
+      "city": "AlUla",
+      "month": "Nov",
+      "month_number": 11,
+      "visitors": 3300
+    },
+    {
+      "city": "AlUla",
+      "month": "Dec",
+      "month_number": 12,
+      "visitors": 3800
+    }
+  ],
+  "historical_tourism": [
+    {
+      "year": 2023,
+      "month": "Jan",
+      "month_number": 1,
+      "date": "2023-01-01",
+      "visitors": 12500,
+      "baseline": 12500.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.745526839
+    },
+    {
+      "year": 2023,
+      "month": "Feb",
+      "month_number": 2,
+      "date": "2023-02-01",
+      "visitors": 13200,
+      "baseline": 13200.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.7872763419
+    },
+    {
+      "year": 2023,
+      "month": "Mar",
+      "month_number": 3,
+      "date": "2023-03-01",
+      "visitors": 14600,
+      "baseline": 14600.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.8707753479
+    },
+    {
+      "year": 2023,
+      "month": "Apr",
+      "month_number": 4,
+      "date": "2023-04-01",
+      "visitors": 15800,
+      "baseline": 15800.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.9423459245
+    },
+    {
+      "year": 2023,
+      "month": "May",
+      "month_number": 5,
+      "date": "2023-05-01",
+      "visitors": 13900,
+      "baseline": 13900.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.8290258449
+    },
+    {
+      "year": 2023,
+      "month": "Jun",
+      "month_number": 6,
+      "date": "2023-06-01",
+      "visitors": 16700,
+      "baseline": 16700.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.9960238569
+    },
+    {
+      "year": 2023,
+      "month": "Jul",
+      "month_number": 7,
+      "date": "2023-07-01",
+      "visitors": 19400,
+      "baseline": 19400.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 1.1570576541
+    },
+    {
+      "year": 2023,
+      "month": "Aug",
+      "month_number": 8,
+      "date": "2023-08-01",
+      "visitors": 18600,
+      "baseline": 18600.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 1.1093439364
+    },
+    {
+      "year": 2023,
+      "month": "Sep",
+      "month_number": 9,
+      "date": "2023-09-01",
+      "visitors": 15100,
+      "baseline": 15100.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 0.9005964215
+    },
+    {
+      "year": 2023,
+      "month": "Oct",
+      "month_number": 10,
+      "date": "2023-10-01",
+      "visitors": 17800,
+      "baseline": 17800.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 1.0616302187
+    },
+    {
+      "year": 2023,
+      "month": "Nov",
+      "month_number": 11,
+      "date": "2023-11-01",
+      "visitors": 20500,
+      "baseline": 20500.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 1.2226640159
+    },
+    {
+      "year": 2023,
+      "month": "Dec",
+      "month_number": 12,
+      "date": "2023-12-01",
+      "visitors": 23100,
+      "baseline": 23100.0,
+      "year_growth": null,
+      "excess": 0.0,
+      "seasonal_index": 1.3777335984
+    },
+    {
+      "year": 2024,
+      "month": "Jan",
+      "month_number": 1,
+      "date": "2024-01-01",
+      "visitors": 13900,
+      "baseline": 13750.0,
+      "year_growth": 11.2,
+      "excess": 1.0909090909,
+      "seasonal_index": 0.7513513514
+    },
+    {
+      "year": 2024,
+      "month": "Feb",
+      "month_number": 2,
+      "date": "2024-02-01",
+      "visitors": 14700,
+      "baseline": 14520.0,
+      "year_growth": 11.3636363636,
+      "excess": 1.2396694215,
+      "seasonal_index": 0.7945945946
+    },
+    {
+      "year": 2024,
+      "month": "Mar",
+      "month_number": 3,
+      "date": "2024-03-01",
+      "visitors": 16300,
+      "baseline": 16060.0,
+      "year_growth": 11.6438356164,
+      "excess": 1.4943960149,
+      "seasonal_index": 0.8810810811
+    },
+    {
+      "year": 2024,
+      "month": "Apr",
+      "month_number": 4,
+      "date": "2024-04-01",
+      "visitors": 17400,
+      "baseline": 17380.0,
+      "year_growth": 10.1265822785,
+      "excess": 0.1150747986,
+      "seasonal_index": 0.9405405405
+    },
+    {
+      "year": 2024,
+      "month": "May",
+      "month_number": 5,
+      "date": "2024-05-01",
+      "visitors": 15200,
+      "baseline": 15290.0,
+      "year_growth": 9.3525179856,
+      "excess": -0.5886200131,
+      "seasonal_index": 0.8216216216
+    },
+    {
+      "year": 2024,
+      "month": "Jun",
+      "month_number": 6,
+      "date": "2024-06-01",
+      "visitors": 18200,
+      "baseline": 18370.0,
+      "year_growth": 8.9820359281,
+      "excess": -0.9254218835,
+      "seasonal_index": 0.9837837838
+    },
+    {
+      "year": 2024,
+      "month": "Jul",
+      "month_number": 7,
+      "date": "2024-07-01",
+      "visitors": 21300,
+      "baseline": 21340.0,
+      "year_growth": 9.793814433,
+      "excess": -0.1874414246,
+      "seasonal_index": 1.1513513514
+    },
+    {
+      "year": 2024,
+      "month": "Aug",
+      "month_number": 8,
+      "date": "2024-08-01",
+      "visitors": 20200,
+      "baseline": 20460.0,
+      "year_growth": 8.6021505376,
+      "excess": -1.2707722385,
+      "seasonal_index": 1.0918918919
+    },
+    {
+      "year": 2024,
+      "month": "Sep",
+      "month_number": 9,
+      "date": "2024-09-01",
+      "visitors": 16600,
+      "baseline": 16610.0,
+      "year_growth": 9.9337748344,
+      "excess": -0.060204696,
+      "seasonal_index": 0.8972972973
+    },
+    {
+      "year": 2024,
+      "month": "Oct",
+      "month_number": 10,
+      "date": "2024-10-01",
+      "visitors": 19600,
+      "baseline": 19580.0,
+      "year_growth": 10.1123595506,
+      "excess": 0.102145046,
+      "seasonal_index": 1.0594594595
+    },
+    {
+      "year": 2024,
+      "month": "Nov",
+      "month_number": 11,
+      "date": "2024-11-01",
+      "visitors": 22900,
+      "baseline": 22550.0,
+      "year_growth": 11.7073170732,
+      "excess": 1.5521064302,
+      "seasonal_index": 1.2378378378
+    },
+    {
+      "year": 2024,
+      "month": "Dec",
+      "month_number": 12,
+      "date": "2024-12-01",
+      "visitors": 25700,
+      "baseline": 25410.0,
+      "year_growth": 11.2554112554,
+      "excess": 1.1412829595,
+      "seasonal_index": 1.3891891892
+    },
+    {
+      "year": 2025,
+      "month": "Jan",
+      "month_number": 1,
+      "date": "2025-01-01",
+      "visitors": 15400,
+      "baseline": 15125.0,
+      "year_growth": 10.7913669065,
+      "excess": 1.8181818182,
+      "seasonal_index": 0.7333333333
+    },
+    {
+      "year": 2025,
+      "month": "Feb",
+      "month_number": 2,
+      "date": "2025-02-01",
+      "visitors": 17500,
+      "baseline": 15972.0,
+      "year_growth": 19.0476190476,
+      "excess": 9.5667417981,
+      "seasonal_index": 0.8333333333
+    },
+    {
+      "year": 2025,
+      "month": "Mar",
+      "month_number": 3,
+      "date": "2025-03-01",
+      "visitors": 18200,
+      "baseline": 17666.0,
+      "year_growth": 11.6564417178,
+      "excess": 3.0227555757,
+      "seasonal_index": 0.8666666667
+    },
+    {
+      "year": 2025,
+      "month": "Apr",
+      "month_number": 4,
+      "date": "2025-04-01",
+      "visitors": 18900,
+      "baseline": 19118.0,
+      "year_growth": 8.6206896552,
+      "excess": -1.1402866409,
+      "seasonal_index": 0.9
+    },
+    {
+      "year": 2025,
+      "month": "May",
+      "month_number": 5,
+      "date": "2025-05-01",
+      "visitors": 16800,
+      "baseline": 16819.0,
+      "year_growth": 10.5263157895,
+      "excess": -0.1129674773,
+      "seasonal_index": 0.8
+    },
+    {
+      "year": 2025,
+      "month": "Jun",
+      "month_number": 6,
+      "date": "2025-06-01",
+      "visitors": 20100,
+      "baseline": 20207.0,
+      "year_growth": 10.4395604396,
+      "excess": -0.5295194734,
+      "seasonal_index": 0.9571428571
+    },
+    {
+      "year": 2025,
+      "month": "Jul",
+      "month_number": 7,
+      "date": "2025-07-01",
+      "visitors": 23900,
+      "baseline": 23474.0,
+      "year_growth": 12.20657277,
+      "excess": 1.8147737923,
+      "seasonal_index": 1.1380952381
+    },
+    {
+      "year": 2025,
+      "month": "Aug",
+      "month_number": 8,
+      "date": "2025-08-01",
+      "visitors": 22100,
+      "baseline": 22506.0,
+      "year_growth": 9.4059405941,
+      "excess": -1.8039633875,
+      "seasonal_index": 1.0523809524
+    },
+    {
+      "year": 2025,
+      "month": "Sep",
+      "month_number": 9,
+      "date": "2025-09-01",
+      "visitors": 18500,
+      "baseline": 18271.0,
+      "year_growth": 11.4457831325,
+      "excess": 1.2533523069,
+      "seasonal_index": 0.880952381
+    },
+    {
+      "year": 2025,
+      "month": "Oct",
+      "month_number": 10,
+      "date": "2025-10-01",
+      "visitors": 24500,
+      "baseline": 21538.0,
+      "year_growth": 25.0,
+      "excess": 13.7524375522,
+      "seasonal_index": 1.1666666667
+    },
+    {
+      "year": 2025,
+      "month": "Nov",
+      "month_number": 11,
+      "date": "2025-11-01",
+      "visitors": 26300,
+      "baseline": 24805.0,
+      "year_growth": 14.8471615721,
+      "excess": 6.0270106833,
+      "seasonal_index": 1.2523809524
+    },
+    {
+      "year": 2025,
+      "month": "Dec",
+      "month_number": 12,
+      "date": "2025-12-01",
+      "visitors": 29800,
+      "baseline": 27951.0,
+      "year_growth": 15.953307393,
+      "excess": 6.6151479375,
+      "seasonal_index": 1.419047619
+    }
+  ],
+  "annual_satisfaction": [
+    {
+      "city": "Riyadh",
+      "year": 2024,
+      "satisfaction": 4.3,
+      "respondents": 800
+    },
+    {
+      "city": "Jeddah",
+      "year": 2024,
+      "satisfaction": 4.5,
+      "respondents": 1200
+    },
+    {
+      "city": "Dammam",
+      "year": 2024,
+      "satisfaction": 3.8,
+      "respondents": 200
+    },
+    {
+      "city": "Abha",
+      "year": 2024,
+      "satisfaction": 4.0,
+      "respondents": 300
+    },
+    {
+      "city": "AlUla",
+      "year": 2024,
+      "satisfaction": 4.6,
+      "respondents": 1000
+    },
+    {
+      "city": "Riyadh",
+      "year": 2025,
+      "satisfaction": 4.4,
+      "respondents": 500
+    },
+    {
+      "city": "Jeddah",
+      "year": 2025,
+      "satisfaction": 4.6,
+      "respondents": 600
+    },
+    {
+      "city": "Dammam",
+      "year": 2025,
+      "satisfaction": 3.9,
+      "respondents": 1500
+    },
+    {
+      "city": "Abha",
+      "year": 2025,
+      "satisfaction": 4.1,
+      "respondents": 1400
+    },
+    {
+      "city": "AlUla",
+      "year": 2025,
+      "satisfaction": 4.7,
+      "respondents": 400
+    }
+  ],
+  "cities": [
+    "Riyadh",
+    "Jeddah",
+    "Dammam",
+    "Abha",
+    "AlUla"
+  ],
+  "colors": {
+    "Riyadh": "#0072B2",
+    "Jeddah": "#009E73",
+    "Dammam": "#E69F00",
+    "Abha": "#CC79A7",
+    "AlUla": "#D55E00"
+  },
+  "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "quality": {
+    "Ticket records": 60,
+    "Tourism records": 60,
+    "Joined records": 60,
+    "Unique keys": 60,
+    "Duplicate keys": 0,
+    "Missing values": 0,
+    "Unmatched records": 0,
+    "Invalid values": 0
+  },
+  "reference": {
+    "overall": {
+      "purchases": 32810,
+      "visits": 46150,
+      "price": 331.676318195672,
+      "satisfaction": 4.359999999999999
+    },
+    "cities": {
+      "Riyadh": {
+        "purchases": 9140,
+        "visits": 12600,
+        "price": 300.8369803063457,
+        "satisfaction": 4.308333333333333
+      },
+      "Jeddah": {
+        "purchases": 10910,
+        "visits": 15280,
+        "price": 357.7589367552704,
+        "satisfaction": 4.408333333333334
+      },
+      "Dammam": {
+        "purchases": 5390,
+        "visits": 7520,
+        "price": 247.7922077922078,
+        "satisfaction": 4.2
+      },
+      "Abha": {
+        "purchases": 4390,
+        "visits": 6350,
+        "price": 316.4009111617312,
+        "satisfaction": 4.391666666666667
+      },
+      "AlUla": {
+        "purchases": 2980,
+        "visits": 4400,
+        "price": 505.0,
+        "satisfaction": 4.491666666666666
+      }
+    },
+    "correlations": {
+      "ticket_purchases": -0.23307343897482546,
+      "satisfaction": 0.5099329697130647
+    },
+    "complaints": 433,
+    "complaint_rate": 9.382448537378114,
+    "annual_totals": {
+      "2023": 201200,
+      "2024": 222000,
+      "2025": 252000
+    },
+    "annual_satisfaction": {
+      "2024": 4.4,
+      "2025": 4.1886363636363635
+    }
+  }
+}
