@@ -4,7 +4,7 @@
 
 An independent aviation-inspired business intelligence portfolio project developed as a practical application of SDAIA Academy's **Data Visualization and Storytelling** training. It explores ticket pricing, purchases, tourism, satisfaction and complaints across five Saudi destinations.
 
-**Planned live demo:** [GitHub Pages](https://aseel-aihub.github.io/Riyadh-Air-Analytics/) — deployment has not yet been verified. The included `dashboard.html` works as a standalone offline dashboard.
+**Planned live demo:** [GitHub Pages](https://aseel-aihub.github.io/RiyadhAir-Analytics/) — deployment has not yet been verified. The included `dashboard.html` works as a standalone offline dashboard.
 
 > Educational scenario only. All data are illustrative; this project is not affiliated with, endorsed by, or an official product of Riyadh Air or SDAIA Academy. Destinations are not a verified route list.
 
@@ -58,8 +58,8 @@ See [data dictionary](data/data_dictionary.md), [methodology](docs-methodology/a
 Python, Pandas, NumPy, Plotly Express, HTML, CSS and vanilla JavaScript. The Python builder calculates reference metrics, writes CSV/JSON, and bundles the static interface. The browser recalculates filtered statistics using equivalent formulas. The optional Colab notebook provides 20 interactive training figures in one principal code cell; the production interface uses compact panels and mode selectors instead.
 
 ```bash
-git clone https://github.com/aseel-aihub/Riyadh-Air-Analytics.git
-cd Riyadh-Air-Analytics
+git clone https://github.com/aseel-aihub/RiyadhAir-Analytics.git
+cd RiyadhAir-Analytics
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -71,7 +71,7 @@ On Windows, activate with `.venv\Scripts\activate`. Open `dashboard.html` in a b
 
 ## Publish to GitHub Pages
 
-1. Create a public repository called `Riyadh-Air-Analytics` under `aseel-aihub`.
+1. Create a public repository called `RiyadhAir-Analytics` under `aseel-aihub`.
 2. Push this project to `main`.
 3. In Settings → Pages, choose Deploy from a branch, `main`, `/docs`, and Save.
 4. Verify the public URL, all assets, filters and charts before describing the demo as live.
