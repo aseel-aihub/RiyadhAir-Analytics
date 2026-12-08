@@ -1,7 +1,5 @@
 # Riyadh Air — Executive Analytics & Intelligence Dashboard
 
-![Python](https://img.shields.io/badge/Python-analytics-3776AB) ![Plotly](https://img.shields.io/badge/Plotly-interactive-3F4F75) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-ready-24292e)
-
 An independent aviation-inspired business intelligence portfolio project developed as a practical application of SDAIA Academy's. It explores ticket pricing, purchases, tourism, satisfaction and complaints across five Saudi destinations.
 
 **Planned live demo:** [GitHub Pages](https://aseel-aihub.github.io/RiyadhAir-Analytics/) — deployment has not yet been verified. The included `dashboard.html` works as a standalone offline dashboard.
