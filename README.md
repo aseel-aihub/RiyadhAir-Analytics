@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-analytics-3776AB) ![Plotly](https://img.shields.io/badge/Plotly-interactive-3F4F75) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-ready-24292e)
 
-An independent aviation-inspired business intelligence portfolio project developed as a practical application of SDAIA Academy's **Data Visualization and Storytelling** training. It explores ticket pricing, purchases, tourism, satisfaction and complaints across five Saudi destinations.
+An independent aviation-inspired business intelligence portfolio project developed as a practical application of SDAIA Academy's. It explores ticket pricing, purchases, tourism, satisfaction and complaints across five Saudi destinations.
 
 **Planned live demo:** [GitHub Pages](https://aseel-aihub.github.io/RiyadhAir-Analytics/) — deployment has not yet been verified. The included `dashboard.html` works as a standalone offline dashboard.
 
@@ -53,30 +53,6 @@ The 60-row core dataset represents five cities × 12 weeks starting January 6–
 
 See [data dictionary](data/data_dictionary.md), [methodology](docs-methodology/analytical-methodology.md), [lab coverage](docs-methodology/lab-coverage.md), [limitations](docs-methodology/data-limitations.md), and [verification report](docs-methodology/verification-report.md).
 
-## Technology and local execution
-
-Python, Pandas, NumPy, Plotly Express, HTML, CSS and vanilla JavaScript. The Python builder calculates reference metrics, writes CSV/JSON, and bundles the static interface. The browser recalculates filtered statistics using equivalent formulas. The optional Colab notebook provides 20 interactive training figures in one principal code cell; the production interface uses compact panels and mode selectors instead.
-
-```bash
-git clone https://github.com/aseel-aihub/RiyadhAir-Analytics.git
-cd RiyadhAir-Analytics
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python build_dashboard.py
-python -m unittest discover -s tests -v
-```
-
-On Windows, activate with `.venv\Scripts\activate`. Open `dashboard.html` in a browser. Alternatively serve the static website locally with `python -m http.server 8000 --directory docs` and open `http://localhost:8000/`. No Python server is required for the published site.
-
-## Publish to GitHub Pages
-
-1. Create a public repository called `RiyadhAir-Analytics` under `aseel-aihub`.
-2. Push this project to `main`.
-3. In Settings → Pages, choose Deploy from a branch, `main`, `/docs`, and Save.
-4. Verify the public URL, all assets, filters and charts before describing the demo as live.
-
-See [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Design references and learning outcomes
 
